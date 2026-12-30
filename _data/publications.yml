@@ -1,0 +1,117 @@
+# Publications, shown on both the English and German page in this order.
+#
+# To add one, copy a block and paste it at the top. To remove one, delete its block.
+# Your own name is made bold automatically.
+# Optional lines: venue, publisher, paper, code, in_press (true), image, image_alt, bibtex.
+# Put figures in assets/publications. image_alt describes the figure for screen readers.
+
+- title: "Smooth by Design: Curve Denoising with Autoencoders"
+  authors: Saeedeh Barzegar Khalilsaraei, Jianmin Zheng, and Ursula Augsdörfer
+  venue: International Conference on Computer Graphics, Visualization, Computer Vision and Image Processing
+  year: 2026
+  paper: https://www.researchgate.net/publication/419796873_Smooth_by_Design_Curve_Denoising_with_Autoencoders
+  code: https://github.com/Saeedeh-Barzegar/2D-Curve-Denoising
+  image: /assets/publications/smooth-by-design.png
+  image_alt:
+    en: "A curve reconstructed from noisy data, with a magnified detail showing the smooth tangent directions"
+    de: "Eine aus verrauschten Daten rekonstruierte Kurve mit vergrößertem Ausschnitt der glatten Tangentenrichtungen"
+  bibtex: |
+    @inproceedings{barzegar2026smooth,
+      title     = {Smooth by Design: Curve Denoising with Autoencoders},
+      author    = {Barzegar Khalilsaraei, Saeedeh and Zheng, Jianmin and Augsd{\"o}rfer, Ursula},
+      booktitle = {International Conference on Computer Graphics, Visualization, Computer Vision and Image Processing (CGVCVIP)},
+      year      = {2026}
+    }
+
+- title: "An Inception-based Variational Autoencoder for Curves Generation and Interpolation"
+  authors: Saeedeh Barzegar Khalilsaraei and Ursula Augsdörfer
+  venue: International Conferences in Central Europe on Computer Graphics, Visualization and Computer Vision
+  year: 2025
+  paper: https://dspace.zcu.cz/bitstreams/5c6a90b6-d2b5-4839-8b61-c1c77d84e4bb/download
+  code: https://github.com/Saeedeh-Barzegar/2D-Curve-Interpolation-Generation
+  image: /assets/publications/curve-interpolation.png
+  image_alt:
+    en: "Two design curves and the curve interpolated between them, each turned into a vase shape"
+    de: "Zwei Entwurfskurven und die dazwischen interpolierte Kurve, jeweils als Vasenform dargestellt"
+  bibtex: |
+    @inproceedings{barzegar2025inception,
+      title     = {An Inception-based Variational Autoencoder for Curves Generation and Interpolation},
+      author    = {Barzegar Khalilsaraei, Saeedeh and Augsd{\"o}rfer, Ursula},
+      booktitle = {WSCG 2025 Proceedings},
+      series    = {Computer Science Research Notes},
+      pages     = {237--246},
+      year      = {2025},
+      doi       = {10.24132/CSRN.2025-25}
+    }
+
+- title: "2D B-spline Curve Reconstruction using Convolutional Auto-Encoders and Distance Fields"
+  authors: Alexander Komar, Saeedeh Barzegar Khalilsaraei and Ursula Augsdörfer
+  venue: International Conferences in Central Europe on Computer Graphics, Visualization and Computer Vision
+  year: 2025
+  paper: https://dspace.zcu.cz/bitstreams/2d69d06a-a63e-4e17-a327-0c8767f6431e/download
+  image: /assets/publications/b-spline-distance-fields.png
+  image_alt:
+    en: "Control polygon on its distance field, next to the reconstructed curve in blue and the target curve in red"
+    de: "Kontrollpolygon auf seinem Distanzfeld, daneben die rekonstruierte Kurve in Blau und die Zielkurve in Rot"
+  bibtex: |
+    @inproceedings{komar2025bspline,
+      title     = {2D B-spline Curve Reconstruction using Convolutional Auto-Encoders and Distance Fields},
+      author    = {Komar, Alexander and Barzegar Khalilsaraei, Saeedeh and Augsd{\"o}rfer, Ursula},
+      booktitle = {WSCG 2025 Proceedings},
+      series    = {Computer Science Research Notes},
+      pages     = {113--120},
+      year      = {2025},
+      doi       = {10.24132/CSRN.2025-12}
+    }
+
+- title: "InceptCurves: Curve Reconstruction Using an Inception Network"
+  authors: Saeedeh Barzegar Khalilsaraei, Alexander Komar, Jianmin Zheng, and Ursula Augsdörfer
+  venue: The Visual Computer, 1–11
+  publisher: Springer
+  year: 2024
+  paper: https://link.springer.com/content/pdf/10.1007/s00371-024-03477-1.pdf
+  code: https://github.com/Saeedeh-Barzegar/2D-Curve-Reconstruction
+  image: /assets/publications/inceptcurves.png
+  image_alt:
+    en: "3D curve and control points in blue, with the InceptCurves reconstruction in pink"
+    de: "3D-Kurve und Kontrollpunkte in Blau, die Rekonstruktion von InceptCurves in Pink"
+  bibtex: |
+    @article{barzegar2024inceptcurves,
+      title   = {InceptCurves: Curve Reconstruction Using an Inception Network},
+      author  = {Barzegar Khalilsaraei, Saeedeh and Komar, Alexander and Zheng, Jianmin and Augsd{\"o}rfer, Ursula},
+      journal = {The Visual Computer},
+      volume  = {40},
+      pages   = {4805--4815},
+      year    = {2024},
+      doi     = {10.1007/s00371-024-03477-1}
+    }
+
+- title: "LatEd: A Geometric Latent Vector Editor"
+  authors: Alexander Komar, Michael Kammerer, Saeedeh Barzegar Khalilsaraei, and Ursula Augsdörfer
+  publisher: Václav Skala-UNION Agency
+  year: 2024
+  paper: http://wscg.zcu.cz/WSCG2024/CSRN-2024/D13-2024.pdf
+  image: /assets/publications/lated.png
+  image_alt:
+    en: "A Lego piece morphing step by step into another one"
+    de: "Ein Legostein verwandelt sich schrittweise in einen anderen"
+  bibtex: |
+    @inproceedings{komar2024lated,
+      title     = {LatEd: A Geometric Latent Vector Editor},
+      author    = {Komar, Alexander and Kammerer, Michael and Barzegar Khalilsaraei, Saeedeh and Augsd{\"o}rfer, Ursula},
+      booktitle = {WSCG 2024 Proceedings},
+      series    = {Computer Science Research Notes},
+      pages     = {325--330},
+      year      = {2024},
+      doi       = {10.24132/CSRN.3401.35}
+    }
+
+- title: "An Ensemble-Based Method for Vehicle Color Recognition"
+  authors: Saeedeh Barzegar Khalilsaraei, Manoochehr Kelarestaghi, and Farshad Eshghi
+  venue: "Open Science Index 16, vol. 23: 6"
+  year: 2022
+  paper: https://www.researchgate.net/publication/405022794_An_Ensemble-Based_Method_for_Vehicle_Color_Recognition
+  image: /assets/publications/vehicle-color-recognition.png
+  image_alt:
+    en: "Car images pass through four neural networks, whose color predictions are combined by an ensemble network into one of eight colors"
+    de: "Fahrzeugbilder durchlaufen vier neuronale Netze, deren Farbvorhersagen ein Ensemble-Netz zu einer von acht Farben zusammenführt"

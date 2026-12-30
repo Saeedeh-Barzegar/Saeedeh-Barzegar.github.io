@@ -1,0 +1,120 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign me = site.data.profile -%}
+{%- assign bold_name = '<strong>' | append: me.name | append: '</strong>' -%}
+{%- assign month = site.time | date: '%-m' | minus: 1 -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ me.name }}</title>
+    <meta name="description" content="{{ me.name }} – {{ t.tagline }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+    <link rel="alternate" hreflang="de" href="{{ '/de/' | absolute_url }}">
+    <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+
+<body>
+    <a class="skip-link" href="#about">{{ t.skip_link }}</a>
+
+    <div class="topbar">
+        <div class="wrap">
+            <nav class="menu" aria-label="{{ t.nav_label }}">
+                <a href="#about">{{ t.nav_about }}</a>
+                <a href="#education">{{ t.nav_education }}</a>
+                <a href="#publication">{{ t.nav_publications }}</a>
+            </nav>
+            <nav class="languages" aria-label="{{ t.language_label }}">
+                <a href="{{ '/de/' | relative_url }}" lang="de" hreflang="de" aria-label="DE – Deutsch"{% if page.lang == 'de' %} aria-current="true"{% endif %}>DE</a>
+                <a href="{{ '/' | relative_url }}" lang="en" hreflang="en" aria-label="EN – English"{% if page.lang == 'en' %} aria-current="true"{% endif %}>EN</a>
+            </nav>
+        </div>
+    </div>
+
+    <header id="home" class="profile">
+        <div class="wrap">
+            <img class="portrait" src="{{ me.photo | relative_url }}" width="430" height="516" alt="{{ me.name }}">
+            <div>
+                <h1>{{ me.name }}</h1>
+                <p class="tagline">{{ t.tagline }}</p>
+                <ul class="affiliations">
+                    {%- for item in t.affiliations %}
+                    <li>{% if item.url %}<a href="{{ item.url | escape }}" target="_blank" rel="noopener">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}{% if item.place %}, {{ item.place }}{% endif %}</li>
+                    {%- endfor %}
+                </ul>
+                <p class="email">{{ me.email }}</p>
+                <ul class="profiles">
+                    {%- for link in me.links %}
+                    <li><a href="{{ link.url | escape }}" target="_blank" rel="noopener"><img src="{{ link.icon | relative_url }}" width="20" height="20" alt="">{{ link.name }}</a></li>
+                    {%- endfor %}
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section id="about">
+            <h2>{{ t.about_title }}</h2>
+            <div class="bio">{{ t.bio | markdownify }}</div>
+        </section>
+
+        <section id="education">
+            <h2>{{ t.education_title }}</h2>
+            <ul class="education">
+                {%- for item in t.education %}
+                <li>
+                    <div>
+                        <h3>{{ item.degree }}</h3>
+                        <p>{{ item.place }}</p>
+                    </div>
+                    {%- if item.years %}
+                    <p class="years">{{ item.years }}</p>
+                    {%- endif %}
+                </li>
+                {%- endfor %}
+            </ul>
+        </section>
+
+        <section id="publication">
+            <h2>{{ t.publications_title }}</h2>
+            <ol class="publications">
+                {%- for pub in site.data.publications %}
+                <li>
+                    <div>
+                        <h3 lang="en">{{ pub.title }}</h3>
+                        <p>{{ pub.authors | replace: me.name, bold_name }}</p>
+                        <p class="venue">
+                            {%- if pub.venue %}<cite lang="en">{{ pub.venue }}</cite>, {% endif -%}
+                            {%- if pub.publisher %}{{ pub.publisher }}, {% endif -%}
+                            {{ pub.year }}
+                            {%- if pub.in_press %} ({{ t.in_press }}){% endif -%}
+                        </p>
+                        {%- if pub.paper or pub.code or pub.bibtex %}
+                        <div class="links">
+                            {%- if pub.paper %}<a href="{{ pub.paper | escape }}" target="_blank" rel="noopener" aria-label="{{ t.paper }}: {{ pub.title | escape }}">{{ t.paper }}</a>{% endif %}
+                            {%- if pub.code %}<a href="{{ pub.code | escape }}" target="_blank" rel="noopener" aria-label="{{ t.code }}: {{ pub.title | escape }}">{{ t.code }}</a>{% endif %}
+                            {%- if pub.bibtex %}<details><summary>{{ t.cite }}</summary><pre tabindex="0">{{ pub.bibtex | escape }}</pre></details>{% endif -%}
+                        </div>
+                        {%- endif %}
+                    </div>
+                    {%- if pub.image %}
+                    <a class="figure" href="{{ pub.image | relative_url }}" target="_blank" rel="noopener"><img src="{{ pub.image | relative_url }}" loading="lazy" alt="{{ pub.image_alt[page.lang] | escape }}"></a>
+                    {%- endif %}
+                </li>
+                {%- endfor %}
+            </ol>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>© {{ site.time | date: '%Y' }} {{ me.short_name }}</p>
+            <p>{{ t.last_update }}: {{ t.months[month] }} {{ site.time | date: '%Y' }}</p>
+        </div>
+    </footer>
+</body>
+
+</html>

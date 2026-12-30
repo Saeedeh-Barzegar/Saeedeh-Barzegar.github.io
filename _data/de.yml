@@ -1,0 +1,42 @@
+# German text.
+tagline: "Informatikerin | KI-Entwicklung, Deep Learning & Computer Vision"
+bio: >-
+  Ich bin Doktorandin der Informatik an der Technischen Universität Graz (TU Graz) im Rahmen eines Joint-Degree-Programms mit der Nanyang Technological University (NTU) in Singapur.
+  Seit Oktober 2021 arbeite ich als wissenschaftliche Mitarbeiterin am [Institute of Visual Computing](https://ivc.tugraz.at/){:target="_blank" rel="noopener"} und entwickle dort Deep-Learning-Verfahren zur Rekonstruktion, Entrauschung und Generierung geometrischer 2D- und 3D-Formen.
+
+
+  Meine Forschung befasst sich mit genauen und zugleich groben mathematischen Repräsentationen im 2D-/3D-Bereich, um den Prozess des computergestützten Designs (CAD) zu verbessern.
+  Darüber hinaus wende ich KI-Methoden in der medizinischen Bildverarbeitung und anatomischen Modellierung an und habe vier Forschungsprojekte von Bachelor- und Masterstudierenden zu Bildsegmentierung, Konturerkennung und Kurvenrekonstruktion betreut.
+
+affiliations:
+  - name: Institute of Visual Computing
+    place: Technische Universität Graz
+  - name: Nanyang Technological University, Singapur
+
+# "years" ist optional.
+education:
+  - degree: Doktoratsstudium der Informatik (Joint Degree)
+    place: Technische Universität Graz, Österreich, und Nanyang Technological University, Singapur
+    years: 2021 – heute
+  - degree: Masterstudium der Künstlichen Intelligenz (M.Sc.)
+    place: Kharazmi-Universität, Teheran, Iran
+    years: 2017 – 2020
+  - degree: Bachelorstudium der Softwaretechnik (B.Sc.)
+    place: Universität Guilan, Rascht, Iran
+    years: 2012 – 2016
+
+nav_about: Profil
+nav_education: Ausbildung
+nav_publications: Publikationen
+nav_label: Hauptnavigation
+language_label: Sprache
+skip_link: Zum Inhalt springen
+about_title: Profil
+education_title: Ausbildung
+publications_title: Ausgewählte Publikationen
+paper: Paper
+code: Code
+cite: Zitieren
+in_press: Im Druck
+last_update: Letzte Aktualisierung
+months: [Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember]

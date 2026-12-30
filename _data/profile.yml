@@ -1,0 +1,16 @@
+# Shared by both languages.
+name: Saeedeh Barzegar Khalilsaraei
+short_name: Saeedeh Barzegar
+photo: /assets/photo.jpg
+email: s.barzegarkhalilsaraei[at]tugraz.at
+
+links:
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/saeedeh-barzegar-khalilsaraei-01b4b9151/
+    icon: /assets/social-media-icons/icons8-linkedin-144.png
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?hl=en&user=6Ikmne8AAAAJ
+    icon: /assets/social-media-icons/icons8-google-scholar-144.png
+  - name: GitHub
+    url: https://github.com/Saeedeh-Barzegar
+    icon: /assets/social-media-icons/icons8-github-144.png

@@ -13,10 +13,11 @@ affiliations:
     place: Graz University of Technology
   - name: Nanyang Technological University, Singapore
 
-# "years" is optional.
+# "years" and "joint_place" are optional.
 education:
   - degree: PhD in Computer Science (joint degree)
-    place: Graz University of Technology, Austria, and Nanyang Technological University, Singapore
+    place: Graz University of Technology, Austria
+    joint_place: jointly with Nanyang Technological University, Singapore
     years: 2021 – present
   - degree: Master's degree in Artificial Intelligence (M.Sc.)
     place: Kharazmi University, Tehran, Iran

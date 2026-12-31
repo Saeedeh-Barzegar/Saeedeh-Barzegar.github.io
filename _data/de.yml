@@ -13,10 +13,11 @@ affiliations:
     place: Technische Universität Graz
   - name: Nanyang Technological University, Singapur
 
-# "years" ist optional.
+# "years" und "joint_place" sind optional.
 education:
   - degree: Doktoratsstudium der Informatik (Joint Degree)
-    place: Technische Universität Graz, Österreich, und Nanyang Technological University, Singapur
+    place: Technische Universität Graz, Österreich
+    joint_place: gemeinsam mit der Nanyang Technological University, Singapur
     years: 2021 – heute
   - degree: Masterstudium der Künstlichen Intelligenz (M.Sc.)
     place: Kharazmi-Universität, Teheran, Iran
